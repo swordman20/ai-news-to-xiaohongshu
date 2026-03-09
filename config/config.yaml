@@ -1,0 +1,66 @@
+# AI News to Xiaohongshu 配置文件
+
+# MCP 服务配置
+mcp:
+  xiaohongshu:
+    url: "http://localhost:18060/mcp"
+    port: 18060
+
+# 新闻源配置
+sources:
+  wechat:
+    enabled: true
+    name: "微信公众号"
+  toutiao:
+    enabled: true
+    name: "今日头条"
+  netease:
+    enabled: false
+    name: "网易新闻"
+  sohu:
+    enabled: false
+    name: "搜狐新闻"
+  tencent:
+    enabled: false
+    name: "腾讯新闻"
+
+# 搜索关键词
+keywords:
+  - "人工智能"
+  - "AI"
+  - "大模型"
+  - "ChatGPT"
+  - "科技前沿"
+
+# 小红书发布配置
+xiaohongshu:
+  # 默认标签
+  default_tags:
+    - "AI"
+    - "人工智能"
+    - "科技资讯"
+    - "未来科技"
+    - "数字化转型"
+  
+  # 标题模板
+  title_template: "{title}🔥必看！"
+  
+  # 内容模板
+  content_header: "刚刚看到这篇 AI 资讯，太震撼了！赶紧整理分享给大家👇\n\n"
+  content_footer: "\n还有更多精彩内容...\n\n💡 你觉得哪个趋势最值得关注？欢迎在评论区讨论！"
+  
+  # 发布设置
+  max_points: 8  # 最多提取几个要点
+  max_title_length: 20  # 标题最大长度
+  max_point_length: 50  # 每个要点最大长度
+
+# 定时任务配置
+cron:
+  enabled: false
+  schedule: "0 9 * * *"  # 每天早上9点 (cron 表达式)
+  timezone: "Asia/Shanghai"
+
+# 日志配置
+logging:
+  level: INFO
+  file: "~/.xiaohongshu-mcp/publish.log"

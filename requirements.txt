@@ -1,0 +1,8 @@
+# AI News to Xiaohongshu 依赖
+# 核心依赖（已包含在 news-extractor 中）
+# - pydantic
+# - requests
+# - curl_cffi
+
+# 可选依赖（图片处理）
+Pillow>=10.0.0  # Windows/Linux 图片转换
