@@ -5,7 +5,8 @@ description: |
   支持从微信公众号、今日头条等平台爬取新闻，自动转换为小红书格式并发布。
   跨平台支持：macOS (Intel/Apple Silicon)、Windows x64、Linux x64。
   当用户需要自动化内容运营、批量发布 AI 资讯到小红书时使用。
-homepage: https://github.com/yourname/ai-news-to-xiaohongshu
+homepage: https://github.com/swordman20/ai-news-to-xiaohongshu
+license: MIT
 metadata:
   openclaw:
     emoji: 🤖
