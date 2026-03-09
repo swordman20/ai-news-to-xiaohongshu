@@ -74,11 +74,26 @@ npx skills add yourname/ai-news-to-xiaohongshu
 
 ### 3. 登录小红书
 
+#### macOS / Linux
 ```bash
 mcporter call xiaohongshu.get_login_qrcode
 # 扫码登录后
 mcporter call xiaohongshu.check_login_status
 ```
+
+#### Windows（使用专用脚本）
+```cmd
+# 方式1：使用批处理脚本（推荐）
+scripts\login_windows.bat
+
+# 方式2：直接运行 Python 脚本
+python scripts\login_windows.py
+```
+
+**Windows 登录说明：**
+- Windows 终端可能无法正常显示二维码图片
+- 使用 `login_windows.bat` 会自动将二维码保存到桌面并打开
+- 二维码图片保存在：`%USERPROFILE%\Desktop\xhs_qr_code.png`
 
 ### 4. 运行
 
